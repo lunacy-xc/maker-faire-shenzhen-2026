@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#204bf2"><meta name="referrer" content="no-referrer">
+<title>创客图鉴 · 深圳创客大会 2026</title><link rel="icon" href="logo.svg">
+<link rel="stylesheet" href="style.css"><script src="data.js" defer></script><script src="app.js" defer></script></head>
+<body>
+<header><div class="wrap top">
+<button class="brand" data-page="all"><img src="logo.svg" width="39" height="39" alt="">创客图鉴</button>
+<nav aria-label="主导航"><button data-page="all">展品总览</button><button data-page="docs">展品册</button><button data-page="makers">展商索引</button></nav>
+<div class="actions"><button data-page="saved" class="save" id="saved"></button><button class="present" id="present"><i data-i="screen"></i>演示模式</button></div>
+</div></header>
+<main class="wrap">
+<section id="hero">
+<div class="pattern"></div><img src="maker.svg" class="art" alt="">
+<div class="intro"><p class="eyebrow">MAKER FAIRE SHENZHEN <span>2026</span></p>
+<h1>深圳创客大会</h1>
+<div class="stats"><span><b id="num">66</b> 个展品与项目</span><span><b>34</b> 段现场视频</span><span><b>18</b> 张展品册</span></div>
+<button class="movie" id="tour"><i data-i="play"></i>播放现场精华<span>00:42</span></button>
+</div></section>
+<section id="library" aria-label="展品库">
+<div class="settings"><div><h2 id="heading"></h2><p id="sub"></p></div>
+<div class="tools">
+<div class="search"><i data-i="search"></i><input type="search" id="q" autocomplete="off" placeholder="搜索展品、品牌或功能" aria-label="搜索展品、品牌或功能"><kbd>/</kbd></div>
+<div class="layouts"><button aria-label="网格视图" data-layout="grid"><i data-i="grid"></i></button><button aria-label="列表视图" data-layout="list"><i data-i="list"></i></button></div>
+</div></div>
+<div class="options"><div id="cats"></div><label class="videoFilter"><input id="videoFilter" type="checkbox" role="switch"><span></span>仅看视频</label></div>
+<div id="results"></div>
+<div id="empty" hidden><i data-i="search"></i><h3></h3><p></p><button class="present" id="reset"></button></div></section>
+<section id="end"><div><img src="t/6995.jpg" alt=""><div><h3>现场掠影</h3><p>主舞台、摊位招牌与现场活动</p></div></div><button class="outline" id="snap"><i data-i="photos"></i>查看照片</button></section>
+<footer><span>深圳创客大会 2026　·　内部分享</span><a href="https://www.shenzhenmakerfaire.com/" target="_blank" rel="noopener">大会官网<i data-i="link"></i></a></footer>
+</main>
+<button id="toTop" aria-label="回到顶部" hidden><i data-i="top"></i></button>
+<dialog id="detail"><div class="bar" id="detailBar"></div><div class="detailBody" id="body"></div><div class="bottom" id="bottom"></div></dialog>
+<dialog id="zoom"><div class="bar"><b id="ztitle">大图浏览</b><div class="zTools"><button data-a="minus" aria-label="缩小"><i data-i="minus"></i></button><button data-a="normal">100%</button><button data-a="plus" aria-label="放大"><i data-i="plus"></i></button><button data-a="close" aria-label="关闭大图"><i data-i="x"></i></button></div></div><div id="zoomArea"></div></dialog>
+<dialog id="movie"><div class="bar"><b>现场精华 · 42 秒</b><button data-a="close" aria-label="关闭视频"><i data-i="x"></i></button></div><video playsinline controls preload="none" poster="t/6974.jpg" src="m/tour.mp4" aria-label="深圳创客大会现场精华，含中文字幕"></video><div id="chapters"></div></dialog>
+<dialog id="choose"><div class="bar"><b>演示模式</b><button data-a="close" aria-label="关闭"><i data-i="x"></i></button></div><div id="choices"></div></dialog>
+<div role="status" id="toast"></div></body></html>
